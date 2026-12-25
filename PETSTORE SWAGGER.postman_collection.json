@@ -1,0 +1,456 @@
+{
+  "info": {
+    "_postman_id": "c0a96fe8-94df-4fd6-829c-f09713a5f021",
+    "name": "PETSTORE SWAGGER",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "49972505",
+    "_collection_link": "https://go.postman.co/collection/49972505-c0a96fe8-94df-4fd6-829c-f09713a5f021?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Pet-Everything about Pet",
+      "item": [
+        {
+          "name": "Update an existing pet",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"id\": 10,\r\n  \"name\": \"doggie\",\r\n  \"category\": {\r\n    \"id\": 1,\r\n    \"name\": \"Dogs\"\r\n  },\r\n  \"photoUrls\": [\r\n    \"string\"\r\n  ],\r\n  \"tags\": [\r\n    {\r\n      \"id\": 0,\r\n      \"name\": \"string\"\r\n    }\r\n  ],\r\n  \"status\": \"available\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://petstore3.swagger.io/api/v3/pet",
+              "protocol": "https",
+              "host": [
+                "petstore3",
+                "swagger",
+                "io"
+              ],
+              "path": [
+                "api",
+                "v3",
+                "pet"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Add a new pet to the store",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"id\": 10,\r\n  \"name\": \"doggie\",\r\n  \"category\": {\r\n    \"id\": 1,\r\n    \"name\": \"Dogs\"\r\n  },\r\n  \"photoUrls\": [\r\n    \"string\"\r\n  ],\r\n  \"tags\": [\r\n    {\r\n      \"id\": 0,\r\n      \"name\": \"string\"\r\n    }\r\n  ],\r\n  \"status\": \"available\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://petstore3.swagger.io/api/v3/pet",
+              "protocol": "https",
+              "host": [
+                "petstore3",
+                "swagger",
+                "io"
+              ],
+              "path": [
+                "api",
+                "v3",
+                "pet"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Find Pets by Status",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "[\r\n  {\r\n    \"id\": 10,\r\n    \"name\": \"doggie\",\r\n    \"category\": {\r\n      \"id\": 1,\r\n      \"name\": \"Dogs\"\r\n    },\r\n    \"photoUrls\": [\r\n      \"string\"\r\n    ],\r\n    \"tags\": [\r\n      {\r\n        \"id\": 0,\r\n        \"name\": \"string\"\r\n      }\r\n    ],\r\n    \"status\": \"available\"\r\n  }\r\n",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://petstore3.swagger.io/api/v3/pet/findByStatus?status=available",
+              "protocol": "https",
+              "host": [
+                "petstore3",
+                "swagger",
+                "io"
+              ],
+              "path": [
+                "api",
+                "v3",
+                "pet",
+                "findByStatus"
+              ],
+              "query": [
+                {
+                  "key": "status",
+                  "value": "available"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Find Pets by Tags",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "[\r\n  {\r\n    \"id\": 10,\r\n    \"name\": \"doggie\",\r\n    \"category\": {\r\n      \"id\": 1,\r\n      \"name\": \"Dogs\"\r\n    },\r\n    \"photoUrls\": [\r\n      \"string\"\r\n    ],\r\n    \"tags\": [\r\n      {\r\n        \"id\": 0,\r\n        \"name\": \"string\"\r\n      }\r\n    ],\r\n    \"status\": \"available\"\r\n  }\r\n]",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://petstore3.swagger.io/api/v3/pet/findByTags?tags=string",
+              "protocol": "https",
+              "host": [
+                "petstore3",
+                "swagger",
+                "io"
+              ],
+              "path": [
+                "api",
+                "v3",
+                "pet",
+                "findByTags"
+              ],
+              "query": [
+                {
+                  "key": "tags",
+                  "value": "string"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Find Pets by ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"id\": 10,\r\n  \"name\": \"doggie\",\r\n  \"category\": {\r\n    \"id\": 1,\r\n    \"name\": \"Dogs\"\r\n  },\r\n  \"photoUrls\": [\r\n    \"string\"\r\n  ],\r\n  \"tags\": [\r\n    {\r\n      \"id\": 0,\r\n      \"name\": \"string\"\r\n    }\r\n  ],\r\n  \"status\": \"available\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://petstore3.swagger.io/api/v3/pet/10",
+              "protocol": "https",
+              "host": [
+                "petstore3",
+                "swagger",
+                "io"
+              ],
+              "path": [
+                "api",
+                "v3",
+                "pet",
+                "10"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Update a pet with a form data",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"id\":10,\"name\":\"doggie\",\"category\":{\"id\":1,\"name\":\"Dogs\"},\"photoUrls\":[\"string\"],\"tags\":[{\"id\":0,\"name\":\"string\"}],\"status\":\"available\"}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://petstore3.swagger.io/api/v3/pet",
+              "protocol": "https",
+              "host": [
+                "petstore3",
+                "swagger",
+                "io"
+              ],
+              "path": [
+                "api",
+                "v3",
+                "pet"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "delete a Pet",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://petstore3.swagger.io/api/v3/pet/4",
+              "protocol": "https",
+              "host": [
+                "petstore3",
+                "swagger",
+                "io"
+              ],
+              "path": [
+                "api",
+                "v3",
+                "pet",
+                "4"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Upload an Image",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/octet-stream"
+              }
+            ],
+            "body": {
+              "mode": "file",
+              "file": {
+                "src": "Jsbx8RM51/Screenshot 2026-10-30 112241.png"
+              }
+            },
+            "url": {
+              "raw": "https://petstore3.swagger.io/api/v3/pet/10/uploadImage",
+              "protocol": "https",
+              "host": [
+                "petstore3",
+                "swagger",
+                "io"
+              ],
+              "path": [
+                "api",
+                "v3",
+                "pet",
+                "10",
+                "uploadImage"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Store-Access to Pet store order",
+      "item": [
+        {
+          "name": "Return Pet inventories by Status",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"additionalProp1\": 0,\r\n  \"additionalProp2\": 0,\r\n  \"additionalProp3\": 0\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://petstore3.swagger.io/api/v3/store/inventory",
+              "protocol": "https",
+              "host": [
+                "petstore3",
+                "swagger",
+                "io"
+              ],
+              "path": [
+                "api",
+                "v3",
+                "store",
+                "inventory"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Place an Order for a pet",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"id\": 10,\r\n  \"petId\": 198772,\r\n  \"quantity\": 7,\r\n  \"shipDate\": \"2026-12-25T00:22:09.585Z\",\r\n  \"status\": \"approved\",\r\n  \"complete\": true\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://petstore3.swagger.io/api/v3/store/order",
+              "protocol": "https",
+              "host": [
+                "petstore3",
+                "swagger",
+                "io"
+              ],
+              "path": [
+                "api",
+                "v3",
+                "store",
+                "order"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Find Purchase order by ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"id\": 10,\r\n  \"petId\": 198772,\r\n  \"quantity\": 7,\r\n  \"shipDate\": \"2026-12-25T00:27:07.868Z\",\r\n  \"status\": \"approved\",\r\n  \"complete\": true\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://petstore3.swagger.io/api/v3/store/order/5",
+              "protocol": "https",
+              "host": [
+                "petstore3",
+                "swagger",
+                "io"
+              ],
+              "path": [
+                "api",
+                "v3",
+                "store",
+                "order",
+                "5"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Delete Purchase order by Identifier",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "https://petstore3.swagger.io/api/v3/store/order/5",
+              "protocol": "https",
+              "host": [
+                "petstore3",
+                "swagger",
+                "io"
+              ],
+              "path": [
+                "api",
+                "v3",
+                "store",
+                "order",
+                "5"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "User",
+      "item": [
+        {
+          "name": "Create User",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"id\": 10,\r\n  \"username\": \"theUser\",\r\n  \"firstName\": \"John\",\r\n  \"lastName\": \"James\",\r\n  \"email\": \"john@email.com\",\r\n  \"password\": \"12345\",\r\n  \"phone\": \"12345\",\r\n  \"userStatus\": 1\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://petstore3.swagger.io/api/v3/user",
+              "protocol": "https",
+              "host": [
+                "petstore3",
+                "swagger",
+                "io"
+              ],
+              "path": [
+                "api",
+                "v3",
+                "user"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}
